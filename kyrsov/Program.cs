@@ -101,7 +101,7 @@
     }
     else if (mode == "2")
     {
-      Console.WriteLine("\n--- Вхід Другого Гравця ---");
+      Console.WriteLine("\nВхід Другого Гравця ");
       Console.Write("Логін друга: ");
       string friendLogin = Console.ReadLine();
       Console.Write("Пароль друга: ");
@@ -164,7 +164,7 @@
 
   static void LoginUser(UserService service)
   {
-    Console.WriteLine("\n--- ВХІД ---");
+    Console.WriteLine("\n ВХІД ");
     Console.Write("Введіть логін: ");
     string username = Console.ReadLine();
 
@@ -197,7 +197,7 @@
 
     var history = gameService.GetPlayerHistory(currentUser.Id);
 
-    Console.WriteLine($"\n--- ІСТОРІЯ ІГОР ({currentUser.Username}) ---");
+    Console.WriteLine($"\n ІСТОРІЯ ІГОР ({currentUser.Username}) ");
     if (history.Count == 0)
     {
       Console.WriteLine("Історія порожня. Зіграйте хоч одну гру!");
@@ -215,7 +215,7 @@
 
   static void ShowAllUsers(UserService service)
   {
-    Console.WriteLine("\n--- РЕЙТИНГ ГРАВЦІВ ---");
+    Console.WriteLine("\n РЕЙТИНГ ГРАВЦІВ " );
     var users = service.GetAllUsers().OrderByDescending(u => u.Rating);
 
     int i = 1;
